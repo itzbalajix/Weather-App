@@ -7,12 +7,20 @@ This is my **4th JavaScript project** as part of my MCA 1st Year portfolio.
  
 ## 🖼 Preview
  
-![WeatherNow App Screenshot](screenshots/.png)
+![WeatherNow App Screenshot](screenshots/Weather-App-SS1.png)
+
+![WeatherNow App Screenshot](screenshots/Weather-App-SS2.png)
  
 > *Search any city and get real-time weather data instantly.*
  
 ---
- 
+ ## 🔗 Live Demo
+
+🚀 Try the app live here:  
+https://weather-app-six-murex-71.vercel.app/
+
+> ⚠️ Note: The live demo requires a valid OpenWeatherMap API key to fetch real-time weather data. If the API limit is exceeded or the key becomes inactive, weather results may not load properly.
+---
 ## ✨ Features
  
 - 🔍 Search weather by city name
@@ -151,8 +159,8 @@ The app maps OpenWeatherMap's numeric condition codes to emojis:
 **Your Name**
 MCA 1st Year Student
  
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- GitHub: (https://github.com/itzbalajix)
+- LinkedIn:(https://www.linkedin.com/in/balaji-m-131573353/)
 ---
  
 ## 📄 License
